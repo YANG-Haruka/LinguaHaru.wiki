@@ -17,6 +17,6 @@
 | | | |
 |:-:|:-:|:-:|
 | 🇨🇳 **简体中文** | 🇬🇧 **English** | 🇯🇵 **日本語** |
-| [进入中文首页](中文/中文-Home.md) | [Go to English Home](English/English-Home.md) | [日本語ホームへ](日本語/日本語-Home.md) |
+| [进入中文首页](中文/中文-Home) | [Go to English Home](English/English-Home) | [日本語ホームへ](日本語/日本語-Home) |
 
 </div>
