@@ -29,10 +29,9 @@ The title "アレイさん" may become “Miss 艾蕾” or “Mr. 埃雷”, le
 
 By adding the following entry to the glossary:
 
-```csv
-ja,zh
-アレイ,艾蕾
-```
+| ja   | zh   |
+|------|------|
+| アレイ | 艾蕾 |
 
 AI will use the desired translation consistently.
 
@@ -42,10 +41,11 @@ AI will use the desired translation consistently.
 
 Glossary files must be in `.csv` format, structured as:
 
-```csv
-en,zh,ja
-Trump,主席,大統領
-```
+### ✅ Glossary Format Example
+
+| en    | zh   | ja     |
+|-------|------|--------|
+| Trump | 主席 | 大統領 |
 
 - The first row defines language columns
 - From the second row: term mappings
@@ -71,6 +71,5 @@ LinguaHaru/glossary/Default.csv
 
 ## ⚠️ Notes
 
-- Glossary use is implemented via prompt injection
-- **It does not guarantee 100% accuracy**
-- Some models may ignore glossary instructions
+- Glossaries are injected into prompts to guide AI translation
+- **Effectiveness is not guaranteed** — some models may ignore them
