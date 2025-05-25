@@ -2,24 +2,24 @@
   <h1>📚 LinguaHaru Documentation Index</h1>
   <p>
     English |
-    <a href="../中文/Home">简体中文</a> |
-    <a href="../日本語/Home">日本語</a>
+    <a href="zh-Home">简体中文</a> |
+    <a href="jp-Home">日本語</a>
   </p>
 </div>
 
 ## Overall
-* [Basic Tutorial](Basic-Tutorial)
-* [Supported File Format](Supported-File-Format)
+* [Basic Tutorial](basic-tutorial)
+* [Supported File Format](supported-formats)
 
 ## Interface Settings
-* [Local](Interface-Settings/Local)
-* [Online](Interface-Settings/Online)
-* [Free Online API](Interface-Settings/Free-API)
+* [Local](api-local)
+* [Online](api-online)
+* [Free Online API](api-free)
 
 ## Feature Description
-* [Custom API](Feature-Description/Custom-API)
-* [Custom Language](Feature-Description/Custom-Language)
-* [Glossary](Feature-Description/Glossary)
-* [LAN Mode](Feature-Description/LAN-Mode)
-* [Bilingual View (Word only)](Feature-Description/Bilingual-Word)
-* [Excel Mode 2 (Word only)](Feature-Description/Excel-Mode2-Word)
+* [Custom API](feature-custom-api)
+* [Custom Language](feature-custom-language)
+* [Glossary](feature-glossary)
+* [LAN Mode](feature-lan-mode)
+* [Bilingual View (Word only)](feature-bilingual-word)
+* [Excel Mode 2 (Word only)](feature-excel2-word)

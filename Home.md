@@ -16,7 +16,7 @@
 
 | | | |
 |:-:|:-:|:-:|
-| ZH **简体中文** | EN **English** | JA **日本語** |
+| **简体中文** | **English** | **日本語** |
 | [进入中文首页](zh-Home) | [Go to English Home](en-Home) | [日本語ホームへ](jp-Home) |
 
 </div>
