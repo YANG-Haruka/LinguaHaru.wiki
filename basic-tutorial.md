@@ -47,7 +47,7 @@ See: [Supported Formats](zh-supported-formats.md)
 
 ## ⚙️ Workflow (Step-by-Step)
 
-1. Visit [Releases Page](https://github.com/YOUR_PROJECT/releases) and download the latest version of LinguaHaru  
+1. Visit [Releases Page](https://https://github.com/YANG-Haruka/LinguaHaru/releases) and download the latest version of LinguaHaru  
 2. Extract to any folder and double-click `LinguaHaru.exe`  
 3. Set **source language** and **target language** (e.g., Chinese → English)  
 4. Choose a model:
