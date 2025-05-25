@@ -18,38 +18,41 @@ Since AI translation has inherent randomness, the same name may be translated di
 
 ---
 
-## 🎯 Example Scenario
+## 📂 How to Use (Detailed)
 
-Imagine the character name "アレイ". Without a glossary, AI might:
-
-- Translate it as “艾蕾” (female)
-- Or as “埃雷” (male)
-
-The title "アレイさん" may become “Miss 艾蕾” or “Mr. 埃雷”, leading to gender confusion and poor reading experience.
-
-By adding the following entry to the glossary:
-
-| ja   | zh   |
-|------|------|
-| アレイ | 艾蕾 |
-
-AI will use the desired translation consistently.
-
----
-
-## 📂 Glossary File Format
-
-Glossary files must be in `.csv` format, structured as:
+Glossary files must be saved in `.csv` format. Example structure:
 
 ### ✅ Glossary Format Example
 
-| en    | zh   | ja     |
-|-------|------|--------|
-| Trump | 主席 | 大統領 |
+| en        | zh     | ja           |
+|-----------|--------|--------------|
+| Trump     | 主席   | 大統領       |
+| New York  | 纽约   | ニューヨーク |
+| Alice     | 爱丽丝 | アリス       |
 
-- The first row defines language columns
-- From the second row: term mappings
-- Bidirectional use is supported
+- First row defines language codes
+- Below are term mappings
+- Bidirectional matching supported (e.g. en→zh, zh→en)
+
+### 🧠 Example Result
+
+Input:
+
+```
+Trump met Alice in New York.
+```
+
+With glossary applied:
+
+```
+主席在纽约见到了爱丽丝。
+```
+
+Without glossary, translations may vary:
+
+- “特朗普在纽约遇见了艾丽丝”
+- “川普在纽约遇到了爱丽斯”
+- “特朗普和爱丽丝在纽约相遇”
 
 ---
 
@@ -64,12 +67,12 @@ LinguaHaru/glossary/Default.csv
 ### 📤 Upload a new glossary
 
 1. Click “Upload Glossary”
-2. Select your `.csv` file
-3. The file will be placed under `LinguaHaru/glossary`
+2. Choose your local `.csv` file
+3. File will be stored in `LinguaHaru/glossary`
 
 ---
 
 ## ⚠️ Notes
 
-- Glossaries are injected into prompts to guide AI translation
+- Glossaries are injected into prompts to guide AI
 - **Effectiveness is not guaranteed** — some models may ignore them
