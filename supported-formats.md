@@ -12,7 +12,7 @@ LinguaHaru supports a variety of mainstream file types for translation. Some for
 ## 📊 Excel (.xlsx)
 
 - ✅ Supports translatable text in spreadsheet cells
-- 📘 Two modes are available, see: [Excel Mode 2 (Excel only)](feature-excel2-word.md)
+- 📘 Two modes are available, see: [Excel Mode 2 (Excel only)](feature-excel2-word)
 
 ## 📑 PowerPoint (.pptx)
 
@@ -26,7 +26,7 @@ LinguaHaru supports a variety of mainstream file types for translation. Some for
 - ❌ Scanned images or photo-based PDFs are not supported
 - ⚠️ Font overlap may occur after translation in some cases. Re-translation or cleaner input is recommended
 
-## 📘 Markdown (.md)
+## 📘 Markdown ()
 
 - ✅ Fully supported with structure retained
 
