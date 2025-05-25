@@ -8,8 +8,7 @@
   <img src="https://img.shields.io/github/stars/YANG-Haruka/LinguaHaru"/>
 </p>
 
-> A one-click file-translation tool powered by cutting-edge large language models.  
-> It supports mainstream formats such as DOCX, PPTX, XLSX, PDF, TXT, and SRT, lets you freely switch between local models and online APIs, and offers advanced features including LAN sharing, custom glossaries, and incremental translation.
+> A one-click file-translation tool powered by large language models.  
 
 ---
 
