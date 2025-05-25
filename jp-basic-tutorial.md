@@ -48,7 +48,7 @@ LinguaHaru は 2 種類の翻訳方式をサポート：
 
 ## ⚙️ 翻訳の流れ（ステップバイステップ）
 
-1. [Releasesページ](https://https://github.com/YANG-Haruka/LinguaHaru/releases) から最新版をダウンロード  
+1. [Releasesページ](https://github.com/YANG-Haruka/LinguaHaru/releases) から最新版をダウンロード  
 2. 任意のフォルダに解凍し、`LinguaHaru.exe` を起動  
 3. **元の言語** と **翻訳後の言語** を設定（例：日本語 → 英語）  
 4. モデルを選択：

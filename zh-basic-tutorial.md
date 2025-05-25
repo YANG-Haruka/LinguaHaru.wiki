@@ -51,7 +51,7 @@ LinguaHaru 支持两种翻译模式：
 
 ## ⚙️ 操作流程（Step-by-Step）
 
-1. 前往 [发布页](https://https://github.com/YANG-Haruka/LinguaHaru/releases) 下载最新版 LinguaHaru，并解压至任意文件夹  
+1. 前往 [发布页](https://github.com/YANG-Haruka/LinguaHaru/releases) 下载最新版 LinguaHaru，并解压至任意文件夹  
 2. 双击 `LinguaHaru.exe` 启动应用  
 3. 设置**源语言**与**目标语言**（例如中文 → 英文）  
 4. 选择翻译模式：
