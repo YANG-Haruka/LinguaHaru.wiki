@@ -12,7 +12,7 @@ LinguaHaru は主要なドキュメント形式に対応していますが、形
 ## 📊 Excel（.xlsx）
 
 - ✅ セル内のテキストを翻訳可能
-- 📘 モード1・モード2あり、詳細：[Excelモード2（Word限定）](jp-feature-excel2-word.md)
+- 📘 モード1・モード2あり、詳細：[Excelモード2（Excel限定）](jp-feature-excel2-word.md)
 
 ## 📑 PowerPoint（.pptx）
 

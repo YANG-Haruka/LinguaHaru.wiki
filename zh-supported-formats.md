@@ -12,7 +12,7 @@ LinguaHaru 支持多种主流文档类型的翻译，但不同格式在处理效
 ## 📊 Excel（.xlsx）
 
 - ✅ 支持文本型单元格内容的翻译
-- 📘 分为两种模式，具体功能与差异请参考：[Excel 模式 2（Word 独占）](zh-feature-excel2-word.md)
+- 📘 分为两种模式，具体功能与差异请参考：[Excel 模式 2（Excel 独占）](zh-feature-excel2-word.md)
 
 ## 📑 PowerPoint（.pptx）
 
