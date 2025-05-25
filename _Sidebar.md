@@ -2,7 +2,7 @@
 
 ---
 
-* 🇨🇳 中文
+* 中文
   * [首页](zh-Home)
   * [基础教程](zh-basic-tutorial)
   * [支持的文件格式](zh-supported-formats)
@@ -20,7 +20,7 @@
 
 ---
 
-* 🇬🇧 English
+* English
   * [Home](en-Home)
   * [Basic Tutorial](basic-tutorial)
   * [Supported Formats](supported-formats)
@@ -38,7 +38,7 @@
 
 ---
 
-* 🇯🇵 日本語
+* 日本語
   * [ホーム](jp-Home)
   * [基礎チュートリアル](jp-basic-tutorial)
   * [対応ファイル形式](jp-supported-formats)
