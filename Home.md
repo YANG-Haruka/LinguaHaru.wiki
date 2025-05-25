@@ -2,9 +2,6 @@
 
 <img src="img/ico.png" alt="LinguaHaru" width="160"/>
 
-# LinguaHaru  
-## Next-Gen AI Translator
-
 <p>
   <img src="https://img.shields.io/github/v/release/YANG-Haruka/LinguaHaru"/>
   <img src="https://img.shields.io/github/license/YANG-Haruka/LinguaHaru"/>
