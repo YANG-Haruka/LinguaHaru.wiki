@@ -29,8 +29,8 @@ LinguaHaru supports two modes:
 
 | Type            | Advantages              | Requirements            | Reference                |
 |-----------------|--------------------------|--------------------------|---------------------------|
-| **Local Models** | Free, offline, controllable | Requires GPU or strong hardware | [Local Setup](zh-api-local.md) |
-| **Online APIs**  | Easy to use, no hardware  | Some services may require payment | [API Setup](zh-api-online.md) |
+| **Local Models** | Free, offline, controllable | Requires GPU or strong hardware | [Local Setup](api-local.md) |
+| **Online APIs**  | Easy to use, no hardware  | Some services may require payment | [API Setup](api-online.md) |
 
 ---
 
@@ -41,7 +41,7 @@ LinguaHaru supports two modes:
 
 > Some formats (like PDF or Markdown) may not retain layout perfectly or may not extract all text.
 
-See: [Supported Formats](zh-supported-formats.md)
+See: [Supported Formats](supported-formats.md)
 
 ---
 
@@ -77,7 +77,7 @@ Auto-detects missing or failed translations and retries:
 - Allows other PCs on the same network to access the translator
 - Great for small teams or home networks
 
-See: [LAN Mode](zh-feature-lan-mode.md)
+See: [LAN Mode](feature-lan-mode.md)
 
 ---
 
@@ -86,7 +86,7 @@ See: [LAN Mode](zh-feature-lan-mode.md)
 - Enforce consistent terms and naming
 - Glossary entries override AI prediction
 
-See: [Glossary](zh-feature-glossary.md)
+See: [Glossary](feature-glossary.md)
 
 ---
 
