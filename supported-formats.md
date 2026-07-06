@@ -1,45 +1,26 @@
-# 📄 Supported File Formats | LinguaHaru
+# Supported Formats
 
-LinguaHaru supports a variety of mainstream file types for translation. Some formats may have limitations depending on their structure and content.
+LinguaHaru translates the **content** of a file while preserving its structure — layout, tables, images, styles and timing. Some formats need an optional [plugin](Plugins-Overview) (installed on demand from inside the app).
 
-## 📝 Word (.docx)
+| Category | Formats | Plugin |
+|---|---|---|
+| Office documents | DOCX · PPTX · XLSX | Built-in |
+| PDF | PDF (layout-preserving) | [PDF](Plugin-PDF) |
+| Text & e-books | TXT · Markdown · HTML · EPUB · ODT · JSON · CSV / TSV | Built-in |
+| Subtitles | SRT · VTT · ASS · SSA · LRC | Built-in |
+| Images | PNG · JPG · WebP · BMP … including scanned manga | [Image OCR](Plugin-Image-OCR) / [Manga](Plugin-Manga) |
+| Video & audio | MP4 · MKV · MP3 · WAV … auto-transcribe + translate subtitles | [Video/Audio](Plugin-Video-Audio) |
+| Live speech | Microphone or system audio, translated as you speak | [Real-Time Voice](Real-Time-Voice) |
 
-- ✅ Supports regular paragraphs and standard formatting
-- ⚠️ Table of Contents (TOC) is not supported
-- ⚠️ If a paragraph contains both **bold** and **regular** text, it will adopt the **format of the first character**  
-  Example: `【I】 am fine` → becomes `【I am fine】` (entirely bold)
+## What "preserved" means
 
-## 📊 Excel (.xlsx)
+* **Office / PDF** — headings, tables (including merged cells and nested tables), inserted images and charts, colors and page breaks stay in place; only the text is translated.
+* **Subtitles** — timing and styling are untouched; you can also output **bilingual** subtitles (original + translation).
+* **Images / Manga** — text is detected, erased, and the translation is drawn back in the original position (vertical typesetting supported for manga).
+* **Video / Audio** — speech is transcribed to subtitles, then translated; you get a subtitle file (and optional bilingual subtitles).
 
-- ✅ Supports translatable text in spreadsheet cells
-- 📘 Two modes are available, see: [Excel Mode 2 (Excel only)](feature-excel2-word)
+## Notes
 
-## 📑 PowerPoint (.pptx)
-
-- ✅ Translates text inside text boxes
-- ⚠️ Bold/regular mixed lines adopt the first word's format (same behavior as Word)
-
-## 📰 PDF (.pdf)
-
-- ⚠️ Table content not yet supported
-- ⚠️ Only supports OCR-processed text PDFs
-- ❌ Scanned images or photo-based PDFs are not supported
-- ⚠️ Font overlap may occur after translation in some cases. Re-translation or cleaner input is recommended
-
-## 📘 Markdown ()
-
-- ✅ Fully supported with structure retained
-
-## 📝 Plain Text (.txt)
-
-- ✅ Full support with all encodings
-- ✅ Highly stable and compatible
-
-## 🎬 Subtitle Files (.srt)
-
-- ✅ Fully supported with timecode structure preserved
-- ✅ Ideal for video subtitle translation
-
-## 📬 Notes
-
-For issues or unsupported formats, please report via GitHub Issue or email. We continuously improve compatibility and accuracy.
+* Bilingual output is available for Word, Excel, PDF, subtitles, TXT, MD, EPUB and HTML — see [Translation Options](Translation-Options).
+* Scanned PDFs with no text layer are automatically routed to [Manga Mode](Plugin-Manga) (GPU OCR) instead of BabelDOC.
+* Large files are processed in smart batches with retries and are fully **[resumable](History-and-Resume)** if interrupted.
